@@ -13,6 +13,9 @@ function Tickets() {
 
   useEffect(() => {
     dispatch(getTicketStats())
+  }, [dispatch])
+
+  useEffect(() => {
     dispatch(getTickets(filterStatus))
   }, [dispatch, filterStatus])
 
